@@ -50,6 +50,8 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
 
 async def async_setup_entry(hass: HomeAssistant, entry: SunConfigEntry) -> bool:
     """Set up from a config entry."""
+    _LOGGER.warning("Raghad test: Sun integration setup is running")
+
     # Remove deprecated solar_rising sensor entity (removed in 2026.1)
     ent_reg = er.async_get(hass)
     if entity_id := ent_reg.async_get_entity_id(
